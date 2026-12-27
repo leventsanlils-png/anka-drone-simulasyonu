@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Orhaniyespor Anka Drone Takımları Simülasyonu</title>
+<meta name="claude:search" content="Üç boyutlu drone futbolu simülasyonu. Sporcular küre kafesli dronlarla rakip halkadan geçerek gol atar; kumanda, klavye veya dokunmatik çubukla oynanır. Yönetici, sporcu ve takım girişi, puan durumu, takım seviyeleri, akademi görevleri ve online oda maçları içerir. Drone soccer simulator.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#14050a">
+<link rel="icon" href="img/logo-256.png"><link rel="apple-touch-icon" href="img/logo-256.png"><link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;1,800&family=Barlow:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<canvas id="cv" aria-label="Drone futbolu sahası"></canvas>
+<main id="app"><section class="hero"><img src="img/logo.webp" alt="Orhaniyespor Drone Takımı logosu" width="900" height="900"><h1>Orhaniyespor Anka Drone Takımları Simülasyonu</h1><p>Yükleniyor…</p></section></main>
+<div id="hud">
+  <div id="score"><div class="t b"><b id="n0"></b><span id="g0">0</span><small id="pen0"></small></div><div class="c"><span id="clk">0:00</span><small id="setl"></small></div><div class="t r"><span id="g1">0</span><b id="n1"></b><small id="pen1"></small></div></div>
+  <div id="btns"><button data-h="cam">Kamera: <span id="camn"></span></button><button data-h="pause">Durdur</button></div>
+  <div id="task"><b id="taskn"></b><p id="taskt"></p><strong id="taskp"></strong><div id="lnav"><button data-h="prev">Geri</button><button data-h="next">İleri</button></div></div>
+  <div id="msg" hidden role="status"></div>
+  <div id="back" hidden>Kendi yarı sahana dön</div>
+  <div id="me"><div><small>İrtifa</small><b id="alt"></b></div><div><small>Hız</small><b id="spd"></b></div><div><small>Kademe</small><span id="gear"><i></i><i></i><i></i><i></i><i></i></span></div><div class="en"><small>Turbo</small><u><i id="en"></i></u></div></div>
+  <canvas id="map" width="200" height="100" aria-hidden="true"></canvas><small id="src"></small>
+  <div id="pad"><div class="st" id="sl"><i></i><small>Yön</small></div><div class="ab"><button data-t="turbo">Turbo</button><button data-t="flip">Takla</button><button data-t="gear">Kademe</button></div><div class="st" id="sr"><i></i><small>İrtifa / dönüş</small></div></div>
+</div>
+<div id="pause" class="ov" hidden></div><div id="fin" class="ov" hidden></div><div id="toast" role="status" hidden></div>
+<script type="module" src="js/ui.js"></script>
+</body>
+</html>
